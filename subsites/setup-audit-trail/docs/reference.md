@@ -925,6 +925,8 @@ ORDER BY CreatedDate DESC LIMIT 1000
     users, limit API access to only allowlisted connected apps
 -   blockConnectedApplication (Connected Apps) - Blocked Connected App Death
     Star
+-   blockOAuthUsrAgtFlowOffOn (OAuth and OpenID Connect Settings) - Changed
+    Allow OAuth User-Agent Flow from enabled to disabled
 -   changeApplicationCallbackUrl (Application) - Changed Connected App Callback
     URL from https://death-star.cloud to
     https://death-star.cloud/oauth2/callback
@@ -1052,7 +1054,7 @@ ORDER BY CreatedDate DESC LIMIT 1000
 ```
 SELECT CreatedDate, CreatedById, CreatedBy.Username, Action, Display, Section, DelegateUser
 FROM SetupAuditTrail
-WHERE Action IN ('addOauthClientCredentialUser','adminApprovedAppsOnlyOffOn','adminApprovedAppsOnlyOnOff','blockConnectedApplication','changeApplicationCallbackUrl','changeApplicationCertificate','changeApplicationClientCredentialEnabled','changeApplicationCodeCredentialEnabled','changeApplicationCodeCredentialPostOnly','changeApplicationContactEmail','changeApplicationContactPhone','changeApplicationDescription','changeApplicationMobileSessionTimeout','changeApplicationNamedUserJwtEnabled','changeApplicationOptionalConsumerSecret','changeApplicationPinLength','changeApplicationPkceRequired','changeApplicationRefreshTokenRotationEnabled','changeApplicationSecretRequiredForRefreshToken','changeApplicationSecretRequiredForTokenExchange','changeApplicationTokenExchangeEnabled','changeIpRelaxationPolicy','changeOauthDefaultScope','changeUserRuntimeAccessPolicy','deleteApplication','deleteApplicationCertificate','deleteConnectedApplication','deleteCustomAttribute','dynamicInitialTokenGeneration','ecAppChildEntityCreated','ecAppChildEntityDeleted','ecAppChildEntityFieldCleared','ecAppChildEntityUpdated','ecAppDeleteValidationCert','ecAppEntityCreated','ecAppEntityDeleted','ecAppEntityUpdated','ecAppFieldCleared','ecAppGenerateConsumerKey','ecAppGenerateConsumerSecret','ecAppInsertValidationCert','ecappOauthConsumerSecretGet','ecAppPolicyUpdated','enabledTokenExchangeFlowManageBit','enableOauth','generateOauthStagedCredential','insertApplication','insertApplicationCertificate','insertConnectedApplication','insertConnectedAppSessionPolicy','unblockConnectedApplication','visualforceApiAccessAllowedOffOn','visualforceApiAccessAllowedOnOff')
+WHERE Action IN ('addOauthClientCredentialUser','adminApprovedAppsOnlyOffOn','adminApprovedAppsOnlyOnOff','blockConnectedApplication','blockOAuthUsrAgtFlowOffOn','changeApplicationCallbackUrl','changeApplicationCertificate','changeApplicationClientCredentialEnabled','changeApplicationCodeCredentialEnabled','changeApplicationCodeCredentialPostOnly','changeApplicationContactEmail','changeApplicationContactPhone','changeApplicationDescription','changeApplicationMobileSessionTimeout','changeApplicationNamedUserJwtEnabled','changeApplicationOptionalConsumerSecret','changeApplicationPinLength','changeApplicationPkceRequired','changeApplicationRefreshTokenRotationEnabled','changeApplicationSecretRequiredForRefreshToken','changeApplicationSecretRequiredForTokenExchange','changeApplicationTokenExchangeEnabled','changeIpRelaxationPolicy','changeOauthDefaultScope','changeUserRuntimeAccessPolicy','deleteApplication','deleteApplicationCertificate','deleteConnectedApplication','deleteCustomAttribute','dynamicInitialTokenGeneration','ecAppChildEntityCreated','ecAppChildEntityDeleted','ecAppChildEntityFieldCleared','ecAppChildEntityUpdated','ecAppDeleteValidationCert','ecAppEntityCreated','ecAppEntityDeleted','ecAppEntityUpdated','ecAppFieldCleared','ecAppGenerateConsumerKey','ecAppGenerateConsumerSecret','ecAppInsertValidationCert','ecappOauthConsumerSecretGet','ecAppPolicyUpdated','enabledTokenExchangeFlowManageBit','enableOauth','generateOauthStagedCredential','insertApplication','insertApplicationCertificate','insertConnectedApplication','insertConnectedAppSessionPolicy','unblockConnectedApplication','visualforceApiAccessAllowedOffOn','visualforceApiAccessAllowedOnOff')
 ORDER BY CreatedDate DESC LIMIT 1000
 ```
 
@@ -2049,7 +2051,9 @@ ORDER BY CreatedDate DESC LIMIT 1000
 -   clickjacknoncustomon (Session Settings) - Changed clickjack protection for
     customer Visualforce pages with standard headers attribute from off to on
 -   coepHeaderEnabledOffOn - Changed Cross-Origin Embedder Policy from off to on
+-   coepHeaderEnabledOnOff - Changed Cross-Origin Embedder Policy from on to off
 -   coopHeaderEnabledOffOn - Changed Cross-Origin Opener Policy from off to on
+-   coopHeaderEnabledOnOff - Changed Cross-Origin Opener Policy from on to off
 -   forcesuloginoff (Session Settings) - Change Relogin After Login-As-User from
     on to off
 -   insertAuthSecurityLevel (Session Settings) - Session Security Level for
@@ -2058,6 +2062,10 @@ ORDER BY CreatedDate DESC LIMIT 1000
     for Logout URL from Off to On
 -   lockipoff (Session Settings) - Change Lock Session IP from on to off
 -   lockipon (Session Settings) - Change Lock Session IP from off to on
+-   logoutOnSessionTimeoutoff (Session Settings) - Changed Force Logout on
+    Session Timeout from on to off
+-   logoutOnSessionTimeouton (Session Settings) - Changed Force Logout on
+    Session Timeout from off to on
 -   postforsessionson (Session Settings) - Changed Use POST requests for
     cross-domain sessions attribute from off to on
 -   requiredSessionLevelForProfile (Session Settings) - Changed profile Admin:
@@ -2070,7 +2078,7 @@ ORDER BY CreatedDate DESC LIMIT 1000
 ```
 SELECT CreatedDate, CreatedById, CreatedBy.Username, Action, Display, Section, DelegateUser
 FROM SetupAuditTrail
-WHERE Action IN ('clickjacknoncustomheaderlessoff','clickjacknoncustomheaderlesson','clickjacknoncustomoff','clickjacknoncustomon','coepHeaderEnabledOffOn','coopHeaderEnabledOffOn','forcesuloginoff','insertAuthSecurityLevel','LocalStorageForLogoutUrlOffOn','lockipoff','lockipon','postforsessionson','requiredSessionLevelForProfile','sessiontimeoutForProfile','updateSessionSecurityLevel')
+WHERE Action IN ('clickjacknoncustomheaderlessoff','clickjacknoncustomheaderlesson','clickjacknoncustomoff','clickjacknoncustomon','coepHeaderEnabledOffOn','coepHeaderEnabledOnOff','coopHeaderEnabledOffOn','coopHeaderEnabledOnOff','forcesuloginoff','insertAuthSecurityLevel','LocalStorageForLogoutUrlOffOn','lockipoff','lockipon','logoutOnSessionTimeoutoff','logoutOnSessionTimeouton','postforsessionson','requiredSessionLevelForProfile','sessiontimeoutForProfile','updateSessionSecurityLevel')
 ORDER BY CreatedDate DESC LIMIT 1000
 ```
 
@@ -2426,6 +2434,19 @@ ORDER BY CreatedDate DESC LIMIT 1000
 SELECT CreatedDate, CreatedById, CreatedBy.Username, Action, Display, Section, DelegateUser
 FROM SetupAuditTrail
 WHERE Action IN ('value_CASE_FEEDS_JOB_STATUS','value_CASE_FEEDS_PROCESSING_STATE')
+ORDER BY CreatedDate DESC LIMIT 1000
+```
+
+### Data Governance
+
+-   insertTagAssignment (Data Governance) - Data Governance: created assignment
+    from tag Observability.Agentforce to Platform Schema Definition
+    AiAgentAction
+
+```
+SELECT CreatedDate, CreatedById, CreatedBy.Username, Action, Display, Section, DelegateUser
+FROM SetupAuditTrail
+WHERE Action IN ('insertTagAssignment')
 ORDER BY CreatedDate DESC LIMIT 1000
 ```
 

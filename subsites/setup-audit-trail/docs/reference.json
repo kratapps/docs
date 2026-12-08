@@ -460,6 +460,13 @@
     "section": "Connected Apps"
   },
   {
+    "action": "blockOAuthUsrAgtFlowOffOn",
+    "display": "Changed Allow OAuth User-Agent Flow from enabled to disabled",
+    "title": "Connected Apps",
+    "category": "Organization Management",
+    "section": "OAuth and OpenID Connect Settings"
+  },
+  {
     "action": "businessHoursOffOn",
     "display": "Organization setup action: businessHoursOffOn has changed.",
     "title": "Org Preferences",
@@ -1827,6 +1834,13 @@
     "section": null
   },
   {
+    "action": "coepHeaderEnabledOnOff",
+    "display": "Changed Cross-Origin Embedder Policy from on to off",
+    "title": "Session Settings",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
     "action": "communitiesDefaultCdnPrefOffOn",
     "display": "Organization setup action: communitiesDefaultCdnPrefOffOn has changed.",
     "title": "Network",
@@ -1941,6 +1955,13 @@
   {
     "action": "coopHeaderEnabledOffOn",
     "display": "Changed Cross-Origin Opener Policy from off to on",
+    "title": "Session Settings",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
+    "action": "coopHeaderEnabledOnOff",
+    "display": "Changed Cross-Origin Opener Policy from on to off",
     "title": "Session Settings",
     "category": "Organization Management",
     "section": null
@@ -4452,6 +4473,13 @@
     "section": "Sharing Sets"
   },
   {
+    "action": "insertTagAssignment",
+    "display": "Data Governance: created assignment from tag Observability.Agentforce to Platform Schema Definition AiAgentAction",
+    "title": "Data Governance",
+    "category": "Data Management",
+    "section": "Data Governance"
+  },
+  {
     "action": "insertTwoFactorInfo2",
     "display": "Time-Based Token added for anakin@skywalker.com",
     "title": "User Activation and Auth",
@@ -4674,6 +4702,20 @@
     "title": "Profiles",
     "category": "Permission Management",
     "section": "Manage Users"
+  },
+  {
+    "action": "logoutOnSessionTimeoutoff",
+    "display": "Changed Force Logout on Session Timeout from on to off",
+    "title": "Session Settings",
+    "category": "Organization Management",
+    "section": "Session Settings"
+  },
+  {
+    "action": "logoutOnSessionTimeouton",
+    "display": "Changed Force Logout on Session Timeout from off to on",
+    "title": "Session Settings",
+    "category": "Organization Management",
+    "section": "Session Settings"
   },
   {
     "action": "lWCFileUploadPrefOffOn",
