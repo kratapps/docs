@@ -16,7 +16,5 @@
 
 **Internal**
 
--   Queries now use SOQL Lib. The old selector classes were removed, and the
-    `Logger_Admin` permission set no longer grants access to them.
 -   Apex classes were moved to API version 68.0.
 -   More unit tests.
