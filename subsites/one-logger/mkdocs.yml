@@ -132,6 +132,7 @@ nav:
       - LoggerTestUtil: docs/reference/LoggerTestUtil.md
   - Release Notes:
     - latest: docs/release-notes/latest.md
+    - "1.64": docs/release-notes/1.64.md
     - "1.61": docs/release-notes/1.61.md
     - "1.60": docs/release-notes/1.60.md
     - "1.59": docs/release-notes/1.59.md
