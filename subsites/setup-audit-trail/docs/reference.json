@@ -259,6 +259,13 @@
     "section": "Connected Apps"
   },
   {
+    "action": "adminBlockedSoapLoginOffOn",
+    "display": "Organization setup action: adminBlockedSoapLoginOffOn has changed.",
+    "title": "Org Preferences",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
     "action": "advancedCMTSecurityOffOn",
     "display": "Organization setup action: advancedCMTSecurityOffOn has changed.",
     "title": "Org Preferences",
@@ -654,6 +661,13 @@
     "title": "Certificate and Key Management",
     "category": "Organization Management",
     "section": "Certificate and Key Management"
+  },
+  {
+    "action": "changeConnectedApplicationMobileTimeout",
+    "display": "Changed connected app Chatter Mobile for BlackBerry Mobile Timeout from null to 10 minutes",
+    "title": "Connected Apps",
+    "category": "Organization Management",
+    "section": "Application"
   },
   {
     "action": "changedActionOverrideContent",
@@ -3248,6 +3262,13 @@
     "section": null
   },
   {
+    "action": "depriveSoqlAccessGuestUserOffOn",
+    "display": "Organization setup action: depriveSoqlAccessGuestUserOffOn has changed.",
+    "title": "Org Preferences",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
     "action": "depriveSoqlAccessOffOn",
     "display": "Organization setup action: depriveSoqlAccessOffOn has changed.",
     "title": "Org Preferences",
@@ -3516,6 +3537,13 @@
   {
     "action": "ecAppPolicyUpdated",
     "display": "Updated the External Client App Global Oauth Settings Death Star Prospector Canvas: Changed NamedUserJwtEnabled from false to true",
+    "title": "Connected Apps",
+    "category": "Organization Management",
+    "section": "External Client Application"
+  },
+  {
+    "action": "ecAppUpdateValidationCert",
+    "display": "Changed the certificate from CN=DeathStarTest to CN=DeathStarUAT, OU=Engineering, O=Galactic Empire, L=Coruscant, ST=CW, C=SW for the external client app called Death Star Prospector Canvas",
     "title": "Connected Apps",
     "category": "Organization Management",
     "section": "External Client Application"
@@ -4539,6 +4567,20 @@
     "action": "jSPublicLoggingLibAllowUIOnOff",
     "display": "Organization setup action: jSPublicLoggingLibAllowUIOnOff has changed.",
     "title": "Org Preferences",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
+    "action": "killSessionsOnPwdResetOn",
+    "display": "Changed Terminate all of a user’s sessions when an admin resets that user’s password from off to on",
+    "title": "Session Settings",
+    "category": "Organization Management",
+    "section": null
+  },
+  {
+    "action": "killUISessionsOnPwdResetOffOn",
+    "display": "Organization setup action: killUISessionsOnPwdResetOffOn has changed.",
+    "title": "Session Settings",
     "category": "Organization Management",
     "section": null
   },
@@ -6965,6 +7007,13 @@
     "title": "Org Config",
     "category": "Organization Management",
     "section": null
+  },
+  {
+    "action": "soapLoginBlockedDormantOrg",
+    "display": "Blocked SOAP API login() because the org had no recent SOAP API logins",
+    "title": "Security Controls",
+    "category": "Organization Management",
+    "section": "User Interface"
   },
   {
     "action": "socialProfilesEnableOffOn",
