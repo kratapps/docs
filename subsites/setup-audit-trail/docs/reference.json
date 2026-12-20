@@ -261,7 +261,7 @@
   {
     "action": "adminBlockedSoapLoginOffOn",
     "display": "Organization setup action: adminBlockedSoapLoginOffOn has changed.",
-    "title": "Org Preferences",
+    "title": "Security Controls",
     "category": "Organization Management",
     "section": null
   },
